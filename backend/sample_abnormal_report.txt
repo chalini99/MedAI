@@ -1,0 +1,28 @@
+MEDICAL LABORATORY REPORT
+
+Patient: Jane Smith
+Date: 26-09-2025
+Lab ID: LAB-2025-002
+
+COMPLETE BLOOD COUNT (CBC)
+============================
+
+Hemoglobin: 10.2 g/dL (Reference: 12-17 g/dL) - LOW
+WBC Count: 7.5 x10^3 /uL (Reference: 4-11 x10^3 /uL)
+Platelets: 220 x10^3 /uL (Reference: 150-400 x10^3 /uL)
+
+METABOLIC PANEL
+===============
+
+Glucose: 125 mg/dL (Reference: 70-100 mg/dL) - HIGH
+Cholesterol: 235 mg/dL (Reference: <200 mg/dL) - HIGH
+
+INTERPRETATION
+==============
+
+Hemoglobin levels are below normal range - possible anemia.
+Glucose and cholesterol levels are elevated.
+Recommend follow-up with physician.
+
+Signed by: Dr. Johnson
+Date: 26-09-2025

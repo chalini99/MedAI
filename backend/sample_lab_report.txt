@@ -1,0 +1,29 @@
+MEDICAL LABORATORY REPORT
+
+Patient: John Doe
+Date: 26-09-2025
+Lab ID: LAB-2025-001
+
+COMPLETE BLOOD COUNT (CBC)
+============================
+
+Hemoglobin: 13.5 g/dL (Reference: 12-17 g/dL)
+WBC Count: 6.2 x10^3 /uL (Reference: 4-11 x10^3 /uL)
+RBC Count: 4.8 million/uL (Reference: 4.5-5.5 million/uL)
+Platelets: 250 x10^3 /uL (Reference: 150-400 x10^3 /uL)
+Hematocrit: 42% (Reference: 36-48%)
+
+METABOLIC PANEL
+===============
+
+Glucose: 95 mg/dL (Reference: 70-100 mg/dL)
+Cholesterol: 185 mg/dL (Reference: <200 mg/dL)
+
+INTERPRETATION
+==============
+
+All parameters are within normal limits.
+Patient shows healthy blood markers.
+
+Signed by: Dr. Smith
+Date: 26-09-2025

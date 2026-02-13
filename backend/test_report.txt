@@ -1,0 +1,16 @@
+MEDICAL LABORATORY REPORT
+
+Patient Name: John Doe
+Date: 2024-01-15
+
+COMPLETE BLOOD COUNT (CBC)
+
+Hemoglobin: 13.5 g/dL (Reference: 12-17 g/dL)
+WBC Count: 7500 cells/μL (Reference: 4000-11000 cells/μL)
+
+METABOLIC PANEL
+
+Glucose: 95 mg/dL (Reference: 70-100 mg/dL)
+Cholesterol: 185 mg/dL (Reference: <200 mg/dL)
+
+All parameters are within normal limits.
